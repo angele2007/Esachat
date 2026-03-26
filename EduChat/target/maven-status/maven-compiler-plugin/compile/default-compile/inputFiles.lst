@@ -1,0 +1,13 @@
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\App.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\config\DBconfig.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\dao\ConversationDAO.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\dao\MessageDAO.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\dao\UserDAO.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\handler\AuthHandler.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\handler\FileHandler.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\handler\MessageHandler.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\model\Conversation.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\model\Fichier.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\model\Message.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\model\User.java
+C:\wamp64\www\ESAchat\EduChat\src\main\java\com\educhat\Server.java
